@@ -1,0 +1,24 @@
+﻿{
+	"nodes":[
+		{"id":"center","type":"file","file":"00 Навигация/Открытые вопросы.md","x":0,"y":0,"width":360,"height":240,"color":"6"},
+		{"id":"doom","type":"file","file":"04 Сюжетные линии/Доктор Дум.md","x":-520,"y":-260,"width":360,"height":220,"color":"1"},
+		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":500,"y":-260,"width":380,"height":240,"color":"1"},
+		{"id":"politics","type":"file","file":"04 Сюжетные линии/Политика Харен-Холла.md","x":-520,"y":120,"width":380,"height":240,"color":"5"},
+		{"id":"alchemists","type":"file","file":"04 Сюжетные линии/Похищение алхимиков.md","x":-60,"y":380,"width":380,"height":240,"color":"5"},
+		{"id":"skiffriend","type":"file","file":"04 Сюжетные линии/Пропажа друга Скифа.md","x":500,"y":120,"width":380,"height":240,"color":"4"},
+		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":1000,"y":-60,"width":360,"height":220,"color":"1"},
+		{"id":"ritual","type":"file","file":"04 Сюжетные линии/Ритуал в шахте.md","x":1000,"y":280,"width":360,"height":220,"color":"1"},
+		{"id":"divine","type":"file","file":"04 Сюжетные линии/Божественное существо у ворот.md","x":1460,"y":280,"width":380,"height":220,"color":"6"}
+	],
+	"edges":[
+		{"id":"s1","fromNode":"center","fromSide":"left","toNode":"doom","toSide":"right","label":"долг мести"},
+		{"id":"s2","fromNode":"center","fromSide":"right","toNode":"doll","toSide":"left","label":"главная тайна"},
+		{"id":"s3","fromNode":"center","fromSide":"left","toNode":"politics","toSide":"right","label":"предатель"},
+		{"id":"s4","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"left","label":"городская крыша?"},
+		{"id":"s5","fromNode":"doll","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"знает как фигуру на столе"},
+		{"id":"s6","fromNode":"skiffriend","fromSide":"right","toNode":"ritual","toSide":"left","label":"шахта"},
+		{"id":"s7","fromNode":"tzeentch","fromSide":"bottom","toNode":"ritual","toSide":"top","label":"культ"},
+		{"id":"s8","fromNode":"ritual","fromSide":"right","toNode":"divine","toSide":"left","label":"существо с копьем"},
+		{"id":"s9","fromNode":"center","fromSide":"right","toNode":"skiffriend","toSide":"left","label":"личный квест"}
+	]
+}

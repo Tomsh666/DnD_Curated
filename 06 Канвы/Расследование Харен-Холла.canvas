@@ -1,0 +1,26 @@
+﻿{
+	"nodes":[
+		{"id":"harhen","type":"file","file":"02 Локации/Харен-Холл.md","x":0,"y":0,"width":380,"height":240,"color":"3"},
+		{"id":"politics","type":"file","file":"04 Сюжетные линии/Политика Харен-Холла.md","x":-520,"y":-260,"width":400,"height":240,"color":"5"},
+		{"id":"saraix","type":"file","file":"03 Персонажи/NPC/Сараикс.md","x":-980,"y":-420,"width":340,"height":220,"color":"1"},
+		{"id":"talaron","type":"file","file":"03 Персонажи/NPC/Таларон.md","x":-980,"y":-120,"width":340,"height":220,"color":"1"},
+		{"id":"alchquest","type":"file","file":"04 Сюжетные линии/Похищение алхимиков.md","x":500,"y":-260,"width":400,"height":240,"color":"5"},
+		{"id":"vovchik","type":"file","file":"03 Персонажи/NPC/Вовчик.md","x":980,"y":-420,"width":340,"height":220,"color":"4"},
+		{"id":"house","type":"file","file":"02 Локации/Харен-Холл/Дом Билли и Вилли.md","x":980,"y":-120,"width":360,"height":220,"color":"3"},
+		{"id":"catacombs","type":"file","file":"02 Локации/Харен-Холл/Катакомбы.md","x":500,"y":160,"width":400,"height":240,"color":"5"},
+		{"id":"library","type":"file","file":"04 Сюжетные линии/Поход в библиотеки.md","x":-520,"y":160,"width":400,"height":240,"color":"6"},
+		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":0,"y":500,"width":400,"height":240,"color":"1"}
+	],
+	"edges":[
+		{"id":"h1","fromNode":"harhen","fromSide":"left","toNode":"politics","toSide":"right","label":"власть"},
+		{"id":"h2","fromNode":"politics","fromSide":"left","toNode":"saraix","toSide":"right","label":"подтвержденный предатель"},
+		{"id":"h3","fromNode":"politics","fromSide":"left","toNode":"talaron","toSide":"right","label":"логистика / поставки"},
+		{"id":"h4","fromNode":"harhen","fromSide":"right","toNode":"alchquest","toSide":"left","label":"пропажи"},
+		{"id":"h5","fromNode":"alchquest","fromSide":"right","toNode":"vovchik","toSide":"left","label":"жертва"},
+		{"id":"h6","fromNode":"alchquest","fromSide":"right","toNode":"house","toSide":"left","label":"пытки"},
+		{"id":"h7","fromNode":"house","fromSide":"bottom","toNode":"catacombs","toSide":"right","label":"проход"},
+		{"id":"h8","fromNode":"catacombs","fromSide":"bottom","toNode":"doll","toSide":"right","label":"телепорт к колизею"},
+		{"id":"h9","fromNode":"library","fromSide":"bottom","toNode":"doll","toSide":"left","label":"старые пропажи и цирк"},
+		{"id":"h10","fromNode":"politics","fromSide":"bottom","toNode":"library","toSide":"top","label":"вырванные страницы"}
+	]
+}

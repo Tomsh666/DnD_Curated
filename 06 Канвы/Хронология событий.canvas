@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# Хронология событий\nОсновной ход кампании от прибытия на Вараам до Стального Бастиона.","x":-640,"y":-260,"width":420,"height":140,"color":"6"},
+		{"id":"varaam","type":"file","file":"01 Мир/Вараам.md","x":-640,"y":0,"width":360,"height":220,"color":"4"},
+		{"id":"locksholt","type":"file","file":"02 Локации/Порт Локсхолт.md","x":-160,"y":0,"width":360,"height":220,"color":"3"},
+		{"id":"doom","type":"file","file":"04 Сюжетные линии/Доктор Дум.md","x":-160,"y":300,"width":360,"height":220,"color":"1"},
+		{"id":"harhen","type":"file","file":"02 Локации/Харен-Холл.md","x":320,"y":0,"width":380,"height":240,"color":"3"},
+		{"id":"tournament","type":"file","file":"04 Сюжетные линии/Турнир и метеорит.md","x":320,"y":330,"width":380,"height":240,"color":"1"},
+		{"id":"steel","type":"file","file":"02 Локации/Стальной Бастион.md","x":920,"y":340,"width":420,"height":260,"color":"3"},
+		{"id":"skiffriend","type":"file","file":"04 Сюжетные линии/Пропажа друга Скифа.md","x":920,"y":780,"width":420,"height":240,"color":"4"},
+		{"id":"library","type":"file","file":"04 Сюжетные линии/Поход в библиотеки.md","x":940,"y":0,"width":380,"height":220,"color":"6"},
+		{"id":"alchemists","type":"file","file":"04 Сюжетные линии/Похищение алхимиков.md","x":940,"y":-340,"width":380,"height":220,"color":"5"},
+		{"id":"politics","type":"file","file":"04 Сюжетные линии/Политика Харен-Холла.md","x":920,"y":-660,"width":380,"height":220,"color":"5"},
+		{"id":"ritual","type":"file","file":"04 Сюжетные линии/Ритуал в шахте.md","x":1540,"y":360,"width":420,"height":240,"color":"1"},
+		{"id":"collapse","type":"file","file":"04 Сюжетные линии/Бой в соборе и обрушение.md","x":1540,"y":740,"width":420,"height":240,"color":"1"},
+		{"id":"divine","type":"file","file":"04 Сюжетные линии/Божественное существо у ворот.md","x":2160,"y":360,"width":400,"height":220,"color":"6"}
+	],
+	"edges":[
+		{"id":"t1","fromNode":"varaam","fromSide":"right","toNode":"locksholt","toSide":"left","label":"прибытие"},
+		{"id":"t2","fromNode":"locksholt","fromSide":"bottom","toNode":"doom","toSide":"top","label":"бойня"},
+		{"id":"t3","fromNode":"locksholt","fromSide":"right","toNode":"harhen","toSide":"left","label":"путь дальше"},
+		{"id":"t4","fromNode":"harhen","fromSide":"bottom","toNode":"tournament","toSide":"top","label":"арена"},
+		{"id":"t5","fromNode":"harhen","fromSide":"right","toNode":"politics","toSide":"left","label":"двор"},
+		{"id":"t6","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"top","label":"возможная связь"},
+		{"id":"t7","fromNode":"alchemists","fromSide":"bottom","toNode":"library","toSide":"top","label":"расследование города"},
+		{"id":"t8","fromNode":"harhen","fromSide":"right","toNode":"steel","toSide":"left","label":"поход"},
+		{"id":"t9","fromNode":"steel","fromSide":"bottom","toNode":"skiffriend","toSide":"top","label":"пропажа"},
+		{"id":"t10","fromNode":"steel","fromSide":"right","toNode":"ritual","toSide":"left","label":"культ"},
+		{"id":"t11","fromNode":"ritual","fromSide":"bottom","toNode":"collapse","toSide":"top","label":"бой и обрушение"},
+		{"id":"t12","fromNode":"collapse","fromSide":"right","toNode":"divine","toSide":"left","label":"существо с копьем"},
+		{"id":"t13","fromNode":"tournament","fromSide":"right","toNode":"steel","toSide":"left","label":"Душекамни"}
+	]
+}

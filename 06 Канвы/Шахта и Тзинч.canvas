@@ -1,0 +1,26 @@
+﻿{
+	"nodes":[
+		{"id":"city","type":"file","file":"02 Локации/Стальной Бастион.md","x":0,"y":0,"width":420,"height":260,"color":"3"},
+		{"id":"mine","type":"file","file":"02 Локации/Стальной Бастион/Шахта.md","x":520,"y":0,"width":400,"height":240,"color":"5"},
+		{"id":"cult","type":"file","file":"01 Мир/Фракции/Культ Тзинча.md","x":1040,"y":-260,"width":400,"height":240,"color":"1"},
+		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":1520,"y":-260,"width":360,"height":220,"color":"1"},
+		{"id":"ritual","type":"file","file":"04 Сюжетные линии/Ритуал в шахте.md","x":1040,"y":120,"width":400,"height":240,"color":"1"},
+		{"id":"divine","type":"file","file":"04 Сюжетные линии/Божественное существо у ворот.md","x":1520,"y":120,"width":380,"height":220,"color":"6"},
+		{"id":"friend","type":"file","file":"04 Сюжетные линии/Пропажа друга Скифа.md","x":520,"y":360,"width":400,"height":240,"color":"4"},
+		{"id":"letter","type":"file","file":"05 Предметы/Часть письма.md","x":0,"y":360,"width":360,"height":220,"color":"4"},
+		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":520,"y":-360,"width":400,"height":240,"color":"1"},
+		{"id":"stones","type":"file","file":"04 Сюжетные линии/Душекамни.md","x":0,"y":-360,"width":360,"height":220,"color":"6"}
+	],
+	"edges":[
+		{"id":"m1","fromNode":"city","fromSide":"right","toNode":"mine","toSide":"left","label":"внутри"},
+		{"id":"m2","fromNode":"mine","fromSide":"right","toNode":"cult","toSide":"left","label":"обосновался"},
+		{"id":"m3","fromNode":"cult","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"служит"},
+		{"id":"m4","fromNode":"cult","fromSide":"bottom","toNode":"ritual","toSide":"top","label":"портал"},
+		{"id":"m5","fromNode":"ritual","fromSide":"right","toNode":"divine","toSide":"left","label":"последствие"},
+		{"id":"m6","fromNode":"friend","fromSide":"top","toNode":"mine","toSide":"bottom","label":"завал и пропажа"},
+		{"id":"m7","fromNode":"letter","fromSide":"right","toNode":"friend","toSide":"left","label":"оставил"},
+		{"id":"m8","fromNode":"doll","fromSide":"left","toNode":"stones","toSide":"right","label":"нужны"},
+		{"id":"m9","fromNode":"stones","fromSide":"bottom","toNode":"city","toSide":"top","label":"добываются здесь"},
+		{"id":"m10","fromNode":"doll","fromSide":"right","toNode":"cult","toSide":"left","label":"мешал получать камни"}
+	]
+}

@@ -1,0 +1,24 @@
+﻿{
+	"nodes":[
+		{"id":"title","type":"text","text":"# Карта кампании\nМаршрут партии и главные узлы истории.","x":-620,"y":-360,"width":420,"height":140,"color":"6"},
+		{"id":"varaam","type":"file","file":"01 Мир/Вараам.md","x":-620,"y":-120,"width":360,"height":220,"color":"4"},
+		{"id":"party","type":"file","file":"03 Персонажи/Искатели.md","x":-620,"y":180,"width":360,"height":220,"color":"2"},
+		{"id":"locksholt","type":"file","file":"02 Локации/Порт Локсхолт.md","x":-120,"y":-120,"width":360,"height":220,"color":"3"},
+		{"id":"doom","type":"file","file":"04 Сюжетные линии/Доктор Дум.md","x":-120,"y":180,"width":360,"height":220,"color":"1"},
+		{"id":"harhen","type":"file","file":"02 Локации/Харен-Холл.md","x":380,"y":-120,"width":380,"height":240,"color":"3"},
+		{"id":"catacombs","type":"file","file":"02 Локации/Харен-Холл/Катакомбы.md","x":380,"y":210,"width":380,"height":220,"color":"5"},
+		{"id":"minecity","type":"file","file":"02 Локации/Стальной Бастион.md","x":900,"y":-120,"width":420,"height":260,"color":"3"},
+		{"id":"mine","type":"file","file":"02 Локации/Стальной Бастион/Шахта.md","x":900,"y":230,"width":420,"height":220,"color":"5"},
+		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":1420,"y":230,"width":360,"height":220,"color":"1"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"varaam","fromSide":"right","toNode":"locksholt","toSide":"left","label":"прибытие"},
+		{"id":"e2","fromNode":"party","fromSide":"right","toNode":"locksholt","toSide":"left","label":"первый город"},
+		{"id":"e3","fromNode":"locksholt","fromSide":"bottom","toNode":"doom","toSide":"top","label":"разгром"},
+		{"id":"e4","fromNode":"locksholt","fromSide":"right","toNode":"harhen","toSide":"left","label":"путь дальше"},
+		{"id":"e5","fromNode":"harhen","fromSide":"bottom","toNode":"catacombs","toSide":"top","label":"расследование"},
+		{"id":"e6","fromNode":"harhen","fromSide":"right","toNode":"minecity","toSide":"left","label":"поход"},
+		{"id":"e7","fromNode":"minecity","fromSide":"bottom","toNode":"mine","toSide":"top","label":"глубже"},
+		{"id":"e8","fromNode":"mine","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"культ и портал"}
+	]
+}

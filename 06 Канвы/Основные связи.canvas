@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {"id":"party","type":"file","file":"03 Персонажи/Искатели.md","x":0,"y":0,"width":380,"height":250,"color":"2"},
+    {"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":520,"y":-280,"width":400,"height":250,"color":"1"},
+    {"id":"stones","type":"file","file":"04 Сюжетные линии/Душекамни.md","x":1040,"y":-280,"width":360,"height":220,"color":"6"},
+    {"id":"supply","type":"file","file":"04 Сюжетные линии/Поставки Душекамней.md","x":1500,"y":-280,"width":400,"height":240,"color":"6"},
+    {"id":"steel","type":"file","file":"02 Локации/Стальной Бастион.md","x":1040,"y":80,"width":400,"height":240,"color":"3"},
+    {"id":"torgrin","type":"file","file":"03 Персонажи/Игроки/Торгрин Каменный Елдак.md","x":1500,"y":100,"width":400,"height":240,"color":"2"},
+    {"id":"sarai","type":"file","file":"03 Персонажи/NPC/Сараикс.md","x":-520,"y":-280,"width":360,"height":230,"color":"1"},
+    {"id":"politics","type":"file","file":"04 Сюжетные линии/Политика Харен-Холла.md","x":-1000,"y":-280,"width":400,"height":240,"color":"5"},
+    {"id":"doom","type":"file","file":"04 Сюжетные линии/Доктор Дум.md","x":0,"y":-520,"width":360,"height":220,"color":"1"},
+    {"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":520,"y":300,"width":360,"height":220,"color":"1"},
+    {"id":"ritual","type":"file","file":"04 Сюжетные линии/Ритуал в шахте.md","x":1040,"y":440,"width":400,"height":240,"color":"1"},
+    {"id":"skif","type":"file","file":"03 Персонажи/NPC/Скиф.md","x":-520,"y":260,"width":360,"height":220,"color":"4"},
+    {"id":"friend","type":"file","file":"04 Сюжетные линии/Пропажа друга Скифа.md","x":-1000,"y":260,"width":400,"height":240,"color":"4"},
+    {"id":"po","type":"file","file":"03 Персонажи/NPC/По.md","x":-1000,"y":580,"width":360,"height":210,"color":"4"},
+    {"id":"danislav","type":"file","file":"03 Персонажи/Игроки/Данислав.md","x":520,"y":620,"width":360,"height":220,"color":"2"}
+  ],
+  "edges": [
+    {"id":"m1","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"},
+    {"id":"m2","fromNode":"doll","fromSide":"right","toNode":"stones","toSide":"left","label":"требует"},
+    {"id":"m3","fromNode":"stones","fromSide":"right","toNode":"supply","toSide":"left","label":"нужны поставки"},
+    {"id":"m4","fromNode":"steel","fromSide":"right","toNode":"supply","toSide":"left","label":"источник"},
+    {"id":"m5","fromNode":"torgrin","fromSide":"top","toNode":"supply","toSide":"bottom","label":"переговоры"},
+    {"id":"m6","fromNode":"party","fromSide":"left","toNode":"sarai","toSide":"right","label":"предатель раскрыт"},
+    {"id":"m7","fromNode":"sarai","fromSide":"left","toNode":"politics","toSide":"right","label":"двор Харен-Холла"},
+    {"id":"m8","fromNode":"party","fromSide":"top","toNode":"doom","toSide":"bottom","label":"месть"},
+    {"id":"m9","fromNode":"doll","fromSide":"top","toNode":"doom","toSide":"right","label":"знает, но молчит"},
+    {"id":"m10","fromNode":"doll","fromSide":"bottom","toNode":"tzeentch","toSide":"top","label":"знает как фигуру на столе"},
+    {"id":"m11","fromNode":"steel","fromSide":"bottom","toNode":"ritual","toSide":"top","label":"культ и портал"},
+    {"id":"m12","fromNode":"tzeentch","fromSide":"right","toNode":"ritual","toSide":"left","label":"наставлял культ"},
+    {"id":"m13","fromNode":"party","fromSide":"left","toNode":"skif","toSide":"right","label":"контакт"},
+    {"id":"m14","fromNode":"skif","fromSide":"left","toNode":"friend","toSide":"right","label":"пропавший друг"},
+    {"id":"m15","fromNode":"friend","fromSide":"bottom","toNode":"po","toSide":"top","label":"завал вместе с По"},
+    {"id":"m16","fromNode":"danislav","fromSide":"top","toNode":"ritual","toSide":"bottom","label":"видел портал"}
+  ]
+}

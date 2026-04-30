@@ -1,0 +1,25 @@
+﻿{
+	"nodes":[
+		{"id":"party","type":"file","file":"03 Персонажи/Искатели.md","x":0,"y":0,"width":360,"height":240,"color":"2"},
+		{"id":"skif","type":"file","file":"03 Персонажи/NPC/Скиф.md","x":480,"y":-260,"width":340,"height":220,"color":"4"},
+		{"id":"friend","type":"file","file":"03 Персонажи/NPC/Друг Скифа.md","x":920,"y":-260,"width":340,"height":220,"color":"4"},
+		{"id":"po","type":"file","file":"03 Персонажи/NPC/По.md","x":920,"y":20,"width":340,"height":200,"color":"4"},
+		{"id":"saraix","type":"file","file":"03 Персонажи/NPC/Сараикс.md","x":-500,"y":-280,"width":340,"height":220,"color":"1"},
+		{"id":"talaron","type":"file","file":"03 Персонажи/NPC/Таларон.md","x":-500,"y":20,"width":340,"height":220,"color":"1"},
+		{"id":"vovchik","type":"file","file":"03 Персонажи/NPC/Вовчик.md","x":0,"y":360,"width":340,"height":220,"color":"5"},
+		{"id":"alchemists","type":"file","file":"01 Мир/Фракции/Культисты и алхимики.md","x":-500,"y":360,"width":380,"height":220,"color":"5"},
+		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":480,"y":360,"width":380,"height":240,"color":"1"},
+		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":940,"y":360,"width":340,"height":220,"color":"1"}
+	],
+	"edges":[
+		{"id":"p1","fromNode":"party","fromSide":"right","toNode":"skif","toSide":"left","label":"контакт"},
+		{"id":"p2","fromNode":"skif","fromSide":"right","toNode":"friend","toSide":"left","label":"друг"},
+		{"id":"p3","fromNode":"friend","fromSide":"bottom","toNode":"po","toSide":"top","label":"помощник"},
+		{"id":"p4","fromNode":"party","fromSide":"left","toNode":"saraix","toSide":"right","label":"предатель раскрыт"},
+		{"id":"p5","fromNode":"party","fromSide":"left","toNode":"talaron","toSide":"right","label":"логистика"},
+		{"id":"p6","fromNode":"vovchik","fromSide":"left","toNode":"alchemists","toSide":"right","label":"жертва"},
+		{"id":"p7","fromNode":"party","fromSide":"bottom","toNode":"vovchik","toSide":"top","label":"свидетель"},
+		{"id":"p8","fromNode":"doll","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"знает как фигуру на столе"},
+		{"id":"p9","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"}
+	]
+}
