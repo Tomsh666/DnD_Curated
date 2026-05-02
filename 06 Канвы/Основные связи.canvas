@@ -2,6 +2,7 @@
   "nodes": [
     {"id":"party","type":"file","file":"03 Персонажи/Искатели.md","x":0,"y":0,"width":380,"height":250,"color":"2"},
     {"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":520,"y":-280,"width":400,"height":250,"color":"1"},
+    {"id":"amphitheater","type":"file","file":"04 Сюжетные линии/Амфитеатр Куклы.md","x":520,"y":-620,"width":400,"height":220,"color":"1"},
     {"id":"stones","type":"file","file":"04 Сюжетные линии/Душекамни.md","x":1040,"y":-280,"width":360,"height":220,"color":"6"},
     {"id":"supply","type":"file","file":"04 Сюжетные линии/Поставки Душекамней.md","x":1500,"y":-280,"width":400,"height":240,"color":"6"},
     {"id":"steel","type":"file","file":"02 Локации/Стальной Бастион.md","x":1040,"y":80,"width":400,"height":240,"color":"3"},
@@ -14,7 +15,15 @@
     {"id":"skif","type":"file","file":"03 Персонажи/NPC/Скиф.md","x":-520,"y":260,"width":360,"height":220,"color":"4"},
     {"id":"friend","type":"file","file":"04 Сюжетные линии/Пропажа друга Скифа.md","x":-1000,"y":260,"width":400,"height":240,"color":"4"},
     {"id":"po","type":"file","file":"03 Персонажи/NPC/По.md","x":-1000,"y":580,"width":360,"height":210,"color":"4"},
-    {"id":"danislav","type":"file","file":"03 Персонажи/Игроки/Данислав.md","x":520,"y":620,"width":360,"height":220,"color":"2"}
+    {"id":"danislav","type":"file","file":"03 Персонажи/Игроки/Данислав.md","x":520,"y":620,"width":360,"height":220,"color":"2"},
+    {"id":"billyinvest","type":"file","file":"04 Сюжетные линии/Расследование Билли и Вилли.md","x":0,"y":920,"width":420,"height":240,"color":"5"},
+    {"id":"pensil","type":"file","file":"03 Персонажи/Игроки/Пенсил Врот.md","x":520,"y":920,"width":360,"height":220,"color":"2"},
+    {"id":"curse","type":"file","file":"04 Сюжетные линии/Проклятие Артизойда.md","x":-520,"y":920,"width":360,"height":220,"color":"1"},
+    {"id":"beads","type":"file","file":"05 Предметы/Магические бусы короля.md","x":-520,"y":-620,"width":360,"height":220,"color":"6"},
+    {"id":"pages","type":"file","file":"04 Сюжетные линии/Три пажа библиотеки.md","x":-1000,"y":-620,"width":400,"height":220,"color":"5"},
+    {"id":"forge","type":"file","file":"02 Локации/Окраины Харен-Холла/Деревня кузнецов.md","x":1500,"y":440,"width":400,"height":220,"color":"3"},
+    {"id":"wheelchair","type":"file","file":"05 Предметы/Боевая инвалидная коляска.md","x":1500,"y":720,"width":400,"height":220,"color":"6"},
+    {"id":"thiefcult","type":"file","file":"01 Мир/Фракции/Культисты божества воровства.md","x":1040,"y":-620,"width":400,"height":220,"color":"1"}
   ],
   "edges": [
     {"id":"m1","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"},
@@ -26,12 +35,21 @@
     {"id":"m7","fromNode":"sarai","fromSide":"left","toNode":"politics","toSide":"right","label":"двор Харен-Холла"},
     {"id":"m8","fromNode":"party","fromSide":"top","toNode":"doom","toSide":"bottom","label":"месть"},
     {"id":"m9","fromNode":"doll","fromSide":"top","toNode":"doom","toSide":"right","label":"знает, но молчит"},
+    {"id":"m9b","fromNode":"doll","fromSide":"top","toNode":"amphitheater","toSide":"bottom","label":"представление Эрика"},
     {"id":"m10","fromNode":"doll","fromSide":"bottom","toNode":"tzeentch","toSide":"top","label":"знает как фигуру на столе"},
     {"id":"m11","fromNode":"steel","fromSide":"bottom","toNode":"ritual","toSide":"top","label":"культ и портал"},
     {"id":"m12","fromNode":"tzeentch","fromSide":"right","toNode":"ritual","toSide":"left","label":"наставлял культ"},
     {"id":"m13","fromNode":"party","fromSide":"left","toNode":"skif","toSide":"right","label":"контакт"},
     {"id":"m14","fromNode":"skif","fromSide":"left","toNode":"friend","toSide":"right","label":"пропавший друг"},
     {"id":"m15","fromNode":"friend","fromSide":"bottom","toNode":"po","toSide":"top","label":"завал вместе с По"},
-    {"id":"m16","fromNode":"danislav","fromSide":"top","toNode":"ritual","toSide":"bottom","label":"видел портал"}
+    {"id":"m16","fromNode":"danislav","fromSide":"top","toNode":"ritual","toSide":"bottom","label":"видел портал"},
+    {"id":"m17","fromNode":"party","fromSide":"bottom","toNode":"billyinvest","toSide":"top","label":"закрыли расследование"},
+    {"id":"m18","fromNode":"pensil","fromSide":"left","toNode":"billyinvest","toSide":"right","label":"месть за алхимика"},
+    {"id":"m19","fromNode":"billyinvest","fromSide":"left","toNode":"curse","toSide":"right","label":"Вилли проклял Артизойда"},
+    {"id":"m20","fromNode":"sarai","fromSide":"top","toNode":"beads","toSide":"bottom","label":"вешал королю"},
+    {"id":"m21","fromNode":"politics","fromSide":"top","toNode":"pages","toSide":"bottom","label":"три пажа библиотеки"},
+    {"id":"m22","fromNode":"torgrin","fromSide":"right","toNode":"forge","toSide":"left","label":"караван / регион"},
+    {"id":"m23","fromNode":"forge","fromSide":"bottom","toNode":"wheelchair","toSide":"top","label":"сделать для Тормунта"},
+    {"id":"m24","fromNode":"steel","fromSide":"top","toNode":"thiefcult","toSide":"bottom","label":"встречены по дороге"}
   ]
 }

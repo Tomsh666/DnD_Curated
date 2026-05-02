@@ -9,7 +9,15 @@
 		{"id":"house","type":"file","file":"02 Локации/Харен-Холл/Дом Билли и Вилли.md","x":980,"y":-120,"width":360,"height":220,"color":"3"},
 		{"id":"catacombs","type":"file","file":"02 Локации/Харен-Холл/Катакомбы.md","x":500,"y":160,"width":400,"height":240,"color":"5"},
 		{"id":"library","type":"file","file":"04 Сюжетные линии/Поход в библиотеки.md","x":-520,"y":160,"width":400,"height":240,"color":"6"},
-		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":0,"y":500,"width":400,"height":240,"color":"1"}
+		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":0,"y":500,"width":400,"height":240,"color":"1"},
+		{"id":"amphitheater","type":"file","file":"04 Сюжетные линии/Амфитеатр Куклы.md","x":500,"y":520,"width":400,"height":220,"color":"1"},
+		{"id":"billyinvest","type":"file","file":"04 Сюжетные линии/Расследование Билли и Вилли.md","x":980,"y":260,"width":400,"height":240,"color":"5"},
+		{"id":"shelter","type":"file","file":"02 Локации/Харен-Холл/Убежище Билли и Вилли.md","x":1460,"y":160,"width":380,"height":220,"color":"3"},
+		{"id":"pensil","type":"file","file":"03 Персонажи/Игроки/Пенсил Врот.md","x":1460,"y":500,"width":360,"height":220,"color":"2"},
+		{"id":"rotten","type":"file","file":"02 Локации/Харен-Холл/Гнилые зубы.md","x":980,"y":620,"width":360,"height":220,"color":"3"},
+		{"id":"beads","type":"file","file":"05 Предметы/Магические бусы короля.md","x":-1460,"y":-420,"width":360,"height":220,"color":"6"},
+		{"id":"pages","type":"file","file":"04 Сюжетные линии/Три пажа библиотеки.md","x":-980,"y":160,"width":360,"height":220,"color":"5"},
+		{"id":"newbody","type":"file","file":"04 Сюжетные линии/Новый труп и старые пропажи.md","x":-520,"y":500,"width":380,"height":220,"color":"5"}
 	],
 	"edges":[
 		{"id":"h1","fromNode":"harhen","fromSide":"left","toNode":"politics","toSide":"right","label":"власть"},
@@ -19,8 +27,16 @@
 		{"id":"h5","fromNode":"alchquest","fromSide":"right","toNode":"vovchik","toSide":"left","label":"жертва"},
 		{"id":"h6","fromNode":"alchquest","fromSide":"right","toNode":"house","toSide":"left","label":"пытки"},
 		{"id":"h7","fromNode":"house","fromSide":"bottom","toNode":"catacombs","toSide":"right","label":"проход"},
-		{"id":"h8","fromNode":"catacombs","fromSide":"bottom","toNode":"doll","toSide":"right","label":"телепорт к колизею"},
+		{"id":"h8","fromNode":"catacombs","fromSide":"bottom","toNode":"amphitheater","toSide":"top","label":"бесконечный туннель"},
+		{"id":"h8b","fromNode":"amphitheater","fromSide":"left","toNode":"doll","toSide":"right","label":"представление"},
 		{"id":"h9","fromNode":"library","fromSide":"bottom","toNode":"doll","toSide":"left","label":"старые пропажи и цирк"},
-		{"id":"h10","fromNode":"politics","fromSide":"bottom","toNode":"library","toSide":"top","label":"вырванные страницы"}
+		{"id":"h10","fromNode":"politics","fromSide":"bottom","toNode":"library","toSide":"top","label":"вырванные страницы"},
+		{"id":"h11","fromNode":"saraix","fromSide":"left","toNode":"beads","toSide":"right","label":"вешал королю"},
+		{"id":"h12","fromNode":"library","fromSide":"right","toNode":"pages","toSide":"left","label":"три пажа"},
+		{"id":"h13","fromNode":"library","fromSide":"bottom","toNode":"newbody","toSide":"top","label":"старые пропажи"},
+		{"id":"h14","fromNode":"catacombs","fromSide":"right","toNode":"billyinvest","toSide":"left","label":"возвращение в подземелье"},
+		{"id":"h15","fromNode":"billyinvest","fromSide":"right","toNode":"shelter","toSide":"left","label":"убежище"},
+		{"id":"h16","fromNode":"pensil","fromSide":"left","toNode":"billyinvest","toSide":"right","label":"месть"},
+		{"id":"h17","fromNode":"billyinvest","fromSide":"bottom","toNode":"rotten","toSide":"top","label":"низовой криминал"}
 	]
 }

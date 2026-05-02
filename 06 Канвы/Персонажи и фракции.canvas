@@ -9,7 +9,12 @@
 		{"id":"vovchik","type":"file","file":"03 Персонажи/NPC/Вовчик.md","x":0,"y":360,"width":340,"height":220,"color":"5"},
 		{"id":"alchemists","type":"file","file":"01 Мир/Фракции/Культисты и алхимики.md","x":-500,"y":360,"width":380,"height":220,"color":"5"},
 		{"id":"doll","type":"file","file":"04 Сюжетные линии/Алториан - Кукла.md","x":480,"y":360,"width":380,"height":240,"color":"1"},
-		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":940,"y":360,"width":340,"height":220,"color":"1"}
+		{"id":"tzeentch","type":"file","file":"04 Сюжетные линии/Тзинч.md","x":940,"y":360,"width":340,"height":220,"color":"1"},
+		{"id":"pensil","type":"file","file":"03 Персонажи/Игроки/Пенсил Врот.md","x":480,"y":700,"width":340,"height":220,"color":"2"},
+		{"id":"arkis","type":"file","file":"03 Персонажи/NPC/Аркис.md","x":920,"y":980,"width":340,"height":220,"color":"4"},
+		{"id":"billy","type":"file","file":"03 Персонажи/NPC/Билли и Вилли.md","x":0,"y":700,"width":340,"height":220,"color":"1"},
+		{"id":"thiefcult","type":"file","file":"01 Мир/Фракции/Культисты божества воровства.md","x":-500,"y":700,"width":380,"height":220,"color":"1"},
+		{"id":"vecna","type":"file","file":"01 Мир/Божества/Векна.md","x":940,"y":700,"width":340,"height":220,"color":"6"}
 	],
 	"edges":[
 		{"id":"p1","fromNode":"party","fromSide":"right","toNode":"skif","toSide":"left","label":"контакт"},
@@ -20,6 +25,13 @@
 		{"id":"p6","fromNode":"vovchik","fromSide":"left","toNode":"alchemists","toSide":"right","label":"жертва"},
 		{"id":"p7","fromNode":"party","fromSide":"bottom","toNode":"vovchik","toSide":"top","label":"свидетель"},
 		{"id":"p8","fromNode":"doll","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"знает как фигуру на столе"},
-		{"id":"p9","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"}
+		{"id":"p9","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"},
+		{"id":"p10","fromNode":"party","fromSide":"bottom","toNode":"billy","toSide":"top","label":"закрытая месть"},
+		{"id":"p11","fromNode":"pensil","fromSide":"left","toNode":"billy","toSide":"right","label":"месть за алхимика"},
+		{"id":"p11b","fromNode":"pensil","fromSide":"bottom","toNode":"arkis","toSide":"left","label":"дешевые зелья"},
+		{"id":"p11c","fromNode":"billy","fromSide":"bottom","toNode":"arkis","toSide":"left","label":"убили"},
+		{"id":"p12","fromNode":"billy","fromSide":"left","toNode":"alchemists","toSide":"bottom","label":"встречались"},
+		{"id":"p13","fromNode":"party","fromSide":"left","toNode":"thiefcult","toSide":"right","label":"встречены на дороге"},
+		{"id":"p14","fromNode":"vecna","fromSide":"left","toNode":"party","toSide":"right","label":"линия Шмотриция"}
 	]
 }
