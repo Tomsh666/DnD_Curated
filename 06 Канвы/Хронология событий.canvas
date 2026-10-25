@@ -29,7 +29,7 @@
 		{"id":"t3","fromNode":"locksholt","fromSide":"right","toNode":"harhen","toSide":"left","label":"путь дальше"},
 		{"id":"t4","fromNode":"harhen","fromSide":"bottom","toNode":"tournament","toSide":"top","label":"арена"},
 		{"id":"t5","fromNode":"harhen","fromSide":"right","toNode":"politics","toSide":"left","label":"двор"},
-		{"id":"t6","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"top","label":"возможная связь"},
+		{"id":"t6","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"top","label":"связь Сараикса подтверждена"},
 		{"id":"t7","fromNode":"alchemists","fromSide":"bottom","toNode":"library","toSide":"top","label":"расследование города"},
 		{"id":"t8","fromNode":"harhen","fromSide":"right","toNode":"steel","toSide":"left","label":"поход"},
 		{"id":"t9","fromNode":"steel","fromSide":"bottom","toNode":"skiffriend","toSide":"top","label":"пропажа"},

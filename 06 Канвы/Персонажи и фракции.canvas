@@ -23,14 +23,14 @@
 		{"id":"p4","fromNode":"party","fromSide":"left","toNode":"saraix","toSide":"right","label":"предатель раскрыт"},
 		{"id":"p5","fromNode":"party","fromSide":"left","toNode":"talaron","toSide":"right","label":"логистика"},
 		{"id":"p6","fromNode":"vovchik","fromSide":"left","toNode":"alchemists","toSide":"right","label":"жертва"},
-		{"id":"p7","fromNode":"party","fromSide":"bottom","toNode":"vovchik","toSide":"top","label":"свидетель"},
+		{"id":"p7","fromNode":"party","fromSide":"bottom","toNode":"vovchik","toSide":"top","label":"свидетель; боится партии"},
 		{"id":"p8","fromNode":"doll","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"знает как фигуру на столе"},
 		{"id":"p9","fromNode":"party","fromSide":"right","toNode":"doll","toSide":"left","label":"долг Душекамней"},
 		{"id":"p10","fromNode":"party","fromSide":"bottom","toNode":"billy","toSide":"top","label":"закрытая месть"},
 		{"id":"p11","fromNode":"pensil","fromSide":"left","toNode":"billy","toSide":"right","label":"месть за алхимика"},
 		{"id":"p11b","fromNode":"pensil","fromSide":"bottom","toNode":"arkis","toSide":"left","label":"дешевые зелья"},
 		{"id":"p11c","fromNode":"billy","fromSide":"bottom","toNode":"arkis","toSide":"left","label":"убили"},
-		{"id":"p12","fromNode":"billy","fromSide":"left","toNode":"alchemists","toSide":"bottom","label":"встречались"},
+		{"id":"p12","fromNode":"alchemists","fromSide":"bottom","toNode":"billy","toSide":"left","label":"знают о них; лично не встречались"},
 		{"id":"p13","fromNode":"party","fromSide":"left","toNode":"thiefcult","toSide":"right","label":"встречены на дороге"},
 		{"id":"p14","fromNode":"vecna","fromSide":"left","toNode":"party","toSide":"right","label":"линия Шмотриция"}
 	]

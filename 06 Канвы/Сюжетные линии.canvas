@@ -23,7 +23,7 @@
 		{"id":"s2","fromNode":"center","fromSide":"right","toNode":"doll","toSide":"left","label":"главная тайна"},
 		{"id":"s2b","fromNode":"doll","fromSide":"top","toNode":"amphitheater","toSide":"bottom","label":"представление"},
 		{"id":"s3","fromNode":"center","fromSide":"left","toNode":"politics","toSide":"right","label":"предатель"},
-		{"id":"s4","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"left","label":"городская крыша?"},
+		{"id":"s4","fromNode":"politics","fromSide":"bottom","toNode":"alchemists","toSide":"left","label":"связь Сараикса подтверждена"},
 		{"id":"s5","fromNode":"doll","fromSide":"right","toNode":"tzeentch","toSide":"left","label":"знает как фигуру на столе"},
 		{"id":"s6","fromNode":"skiffriend","fromSide":"right","toNode":"ritual","toSide":"left","label":"шахта"},
 		{"id":"s7","fromNode":"tzeentch","fromSide":"bottom","toNode":"ritual","toSide":"top","label":"культ"},
@@ -32,7 +32,7 @@
 		{"id":"s10","fromNode":"center","fromSide":"left","toNode":"billyinvest","toSide":"right","label":"закрытая линия"},
 		{"id":"s11","fromNode":"billyinvest","fromSide":"left","toNode":"curse","toSide":"right","label":"последствие"},
 		{"id":"s12","fromNode":"politics","fromSide":"left","toNode":"pages","toSide":"right","label":"пажи библиотеки"},
-		{"id":"s13","fromNode":"alchemists","fromSide":"bottom","toNode":"body","toSide":"top","label":"похожие старые случаи?"},
-		{"id":"s14","fromNode":"center","fromSide":"right","toNode":"thiefcult","toSide":"left","label":"новая неизвестная группа"}
+		{"id":"s13","fromNode":"alchemists","fromSide":"bottom","toNode":"body","toSide":"top","label":"Гипотеза: связь со старыми случаями"},
+		{"id":"s14","fromNode":"center","fromSide":"right","toNode":"thiefcult","toSide":"left","label":"культ Ваэрона"}
 	]
 }

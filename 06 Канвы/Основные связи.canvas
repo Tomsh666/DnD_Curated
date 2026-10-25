@@ -46,7 +46,7 @@
     {"id":"m17","fromNode":"party","fromSide":"bottom","toNode":"billyinvest","toSide":"top","label":"закрыли расследование"},
     {"id":"m18","fromNode":"pensil","fromSide":"left","toNode":"billyinvest","toSide":"right","label":"месть за алхимика"},
     {"id":"m19","fromNode":"billyinvest","fromSide":"left","toNode":"curse","toSide":"right","label":"Вилли проклял Артизойда"},
-    {"id":"m20","fromNode":"sarai","fromSide":"top","toNode":"beads","toSide":"bottom","label":"вешал королю"},
+    {"id":"m20","fromNode":"sarai","fromSide":"top","toNode":"beads","toSide":"bottom","label":"блокировал мысли короля"},
     {"id":"m21","fromNode":"politics","fromSide":"top","toNode":"pages","toSide":"bottom","label":"три пажа библиотеки"},
     {"id":"m22","fromNode":"torgrin","fromSide":"right","toNode":"forge","toSide":"left","label":"караван / регион"},
     {"id":"m23","fromNode":"forge","fromSide":"bottom","toNode":"wheelchair","toSide":"top","label":"сделать для Тормунта"},
